@@ -15,3 +15,26 @@ Cockpit은 Redhat을 중심으로 만들어진 오픈소스 프로젝트다. Git
 ### Cockpit 아키텍처
 
 ![](https://github.com/ablecloud-team/ablecloud-homepage/blob/master/wiki-img/cockpit-single-architecture.png?raw=true)
+
+Cockpit은 시스템 관리를 위해 위와 같은 절차로 접속하여 시스템 API를 실행한다. SSH 클라이언트를 사용하는 것과 유사한 아키텍처를 가지며, 세분화 하여 아키텍처를 살펴보면 다음과 같다. 
+
+* 사용자는 웹 브라우저를 이용해 Cockpit 웹 서버에 접속한다. 
+* Cockpit 웹 서버는 9090 포트로 서비스를 제공하며, Web Socket 방식으로 작동한다. 
+* Cockpit WebSocket은 내부에 사용자 연결 세션을 관리하고, 시스템 API을 호출하는 역할을 하는 Cockpit Bridge와 상호 작용한다. 
+* Cockpit Bridge는 실제 System API를 호출한다. 
+
+위의 아키텍처는 Single Server 상에서 Cockpit이 설치되어 운영되는 아키텍처를 묘사한 것이다. 
+만약 2대 이상의 서버가 클러스터링 된 상태에서 Cockpit을 사용하고, 하나의 마스터 서버를 선정하여 해당 서버의 Cockpit에서 통합관리를 하는 경우가 있다면 이 때의 아키텍처는 위의 그림과는 다르게 될 것이다. Kubernetes Cluster를 구성한 3대의 서버를 예로 들어서 Cockpit의 아키텍처를 살펴보면 다음과 같다. 
+
+![](https://github.com/ablecloud-team/ablecloud-homepage/blob/master/wiki-img/cockpit-3nodes-architecture.png?raw=true)
+
+3개의 노드를 마스터노드의 Cockpit에서 통합 관리하는 경우의 아키텍처를 설명하면 다음과 같다. 
+
+* 마스터 노드를 3개의 노드 중 어느 서버라도 될 수 있다. 이미지에서는 Kubernetes가 설치되어 있는 노드이다. 
+* 각각의 노드에는 모두 Cockpit이 설치되고 실행 중이어야 한다. 
+* 사용자는 마스터 노드의 Cockpit Websocket에 웹 브라우저를 이용해 접속한다. 접속은 SSL을 통해 이루어지며, 인증은 GSSAPI 또는 일반 인증 방식을 사용한다. 
+* 마스터 노드의 Cockpit Websocket은 다른 2개 노드의 SSHD 서비스와 연결된다. 
+* 마스터 노드가 다른 2개 노드의 SSHD에 연결할 때에는 GSSAPI-MIC 또는 Public Key를 이용하는 방식과 일반 인증 방식을 선택하여 사용한다. 
+* 마스터 노드가 각 노드의 명령 전송은 각 노드의 Cockpit Bridge를 통해서 이루어진다. 
+* 각 노드의 Cockpit Bridge는 Kernel 및 System API, 사용자 프로세스 등과 DBus, REST, Syscall 등의 인터페이스를 통해 상호작용한다. 
+

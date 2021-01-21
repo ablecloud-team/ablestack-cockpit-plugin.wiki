@@ -14,4 +14,4 @@ Cockpit은 Redhat을 중심으로 만들어진 오픈소스 프로젝트다. Git
 
 ### Cockpit 아키텍처
 
-![](../ablecloud-homepage/wiki-img/cockpit-single-architecture.png)
+![](https://github.com/ablecloud-team/ablecloud-homepage/blob/master/wiki-img/cockpit-single-architecture.png?raw=true)

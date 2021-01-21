@@ -38,3 +38,6 @@ Cockpit은 시스템 관리를 위해 위와 같은 절차로 접속하여 시�
 * 마스터 노드가 각 노드의 명령 전송은 각 노드의 Cockpit Bridge를 통해서 이루어진다. 
 * 각 노드의 Cockpit Bridge는 Kernel 및 System API, 사용자 프로세스 등과 DBus, REST, Syscall 등의 인터페이스를 통해 상호작용한다. 
 
+### Cockpit UI Pattern
+
+Cockpit은 Redhat의 오픈소스 UI 플랫폼인 PatternFly를 기반으로 개발되어 있다. 

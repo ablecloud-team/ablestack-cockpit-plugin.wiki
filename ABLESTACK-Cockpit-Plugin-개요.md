@@ -4,3 +4,4 @@ HCI를 구성하기 위해 처음 해야 할 일은 바로 서버에 ABLESTACK�
 
 ## Cockpit 이란
 
+![](https://raw.githubusercontent.com/ablecloud-team/ablecloud-homepage/98daf68a0ee8fc4ffd5eaf8c022fc5b1d1ea86fd/wiki-img/BTR.svg)

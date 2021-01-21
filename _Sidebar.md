@@ -1,3 +1,3 @@
 ### ABLESTACK Wiki
 
-HOME
+[HOME](wiki)

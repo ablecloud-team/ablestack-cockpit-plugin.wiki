@@ -48,3 +48,8 @@ PatternFly를 이용하면 빠르게 UI를 개발할 수 있고, 다양한 UI �
 
 ## ABLESTACK Cockpit Plugin
 
+ABLESTACK Cockpit Plugin은 Cockpit에 ABLESTACK 구성요소를 배포할 수 있는 배포 마법사를 제공하고, 구성요소를 조회, 모니터링, 관리할 수 있는 기능을 제공하기 위해서 개발된 플러그인이다. 
+
+### Plugin Architecture
+
+ABLESTACK Cockpit Plugin의 아키텍처는 다음과 같다. 

@@ -38,6 +38,13 @@ Cockpit은 시스템 관리를 위해 위와 같은 절차로 접속하여 시�
 * 마스터 노드가 각 노드의 명령 전송은 각 노드의 Cockpit Bridge를 통해서 이루어진다. 
 * 각 노드의 Cockpit Bridge는 Kernel 및 System API, 사용자 프로세스 등과 DBus, REST, Syscall 등의 인터페이스를 통해 상호작용한다. 
 
-### Cockpit UI Pattern
+### Cockpit UI Pattern/Cockpit API
 
-Cockpit은 Redhat의 오픈소스 UI 플랫폼인 PatternFly를 기반으로 개발되어 있다. 
+Cockpit은 Redhat의 오픈소스 UI 플랫폼인 PatternFly를 기반으로 개발되어 있다. 그리고 시스템 API와의 상호작용 및 사용자 플러그인 개발을 지원하기 위해 Cockpit API를 지원한다. 
+
+PatternFly를 이용하면 빠르게 UI를 개발할 수 있고, 다양한 UI 구성요소를 사용할 수 있다. 일반적인 HTML 구성요소인 Button, List, Checkbox 등 뿐 아니라 다양한 차트 구성요소를 선택할 수 있고, 이러한 구성요소를 이용해 사용자가 원하는 UI를 Cockpit에 추가할 수 있다. 
+
+또한 사용자가 개발한 UI를 통해 호스트를 컨트롤할 수 있도록 Cockpit API를 JavaScript로 제공한다. 일반 System API를 호출하거나, DBus API, REST API, System Command 호출, 파일 입출력, 지속적인 데이터 조회 등의 다양한 기능을 Cockpit API를 이용해 개발할 수 있으며, 이를 통해 호스트에 있는 다양한 시스템과 통합할 수 있다. 
+
+## ABLESTACK Cockpit Plugin
+

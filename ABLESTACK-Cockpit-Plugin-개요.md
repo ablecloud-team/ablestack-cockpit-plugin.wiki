@@ -53,3 +53,20 @@ ABLESTACK Cockpit Plugin은 Cockpit에 ABLESTACK 구성요소를 배포할 수 �
 ### Plugin Architecture
 
 ABLESTACK Cockpit Plugin의 아키텍처는 다음과 같다. 
+
+![](https://github.com/ablecloud-team/ablecloud-homepage/blob/master/wiki-img/cpa-architecture.png?raw=true)
+
+* 관리자는 웹 브라우저를 이용해 Cockpit에 접속한다. 
+* 표시된 Cockpit 화면에서 "ABLESTACK 어플라이언스" 메뉴를 클릭한다. 
+* cockpit-ws는 ABLESTACK 어플라이언스 개요 페이지를 표시한다. 
+* 관리자는 개요 페이지에서 스토리지 VM 배포 마법사, 관리플랫폼 VM 배포 마법사를 실행한다. 
+* 마법사는 PCSD, LIBVIRTD, System Shell 등을 이용해 스토리지/관리플랫폼 VM을 관리자의 설정에 따라 배포한다. 
+
+### Plugin 주요 기능
+
+ABLESTACK Cockpit Plugin은 다음과 같은 기능을 제공한다. 
+
+* ABLESTACK 가상어플라이언스의 상태 조회 및 모니터링
+* ABLESTACK 스토리지 가상어플라이언스의 배포
+* ABLESTACK 관리플랫폼 가상어플라이언스의 배포
+* 기타 ABLESTACK 가상어플라이언스에 대한 관리 기능

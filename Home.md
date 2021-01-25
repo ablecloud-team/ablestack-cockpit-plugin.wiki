@@ -6,6 +6,6 @@ ABLESTACK Cockpit Plugin은 ABLESTACK용 가상 어플라이언스를 배포하�
 
 ABLESTACK Cockpit Plugin에 대한 자세한 내용은 아래의 섹션별 링크를 참고하십시오. 
 
-|[개요](ABLESTACK-Cockpit-Plugin-개요)|[개발 및 빌드]|[디자인 가이드]|[기능설계]|[사용가이드]|
+|[개요](ABLESTACK-Cockpit-Plugin-개요)|[개발 및 빌드]|[표준 가이드]|[기능설계]|[사용가이드]|
 |:---:|:---:|:---:|:---:|:---:|
-|ABLESTACK Cockpit Plugin에 대한 소개|Plugin 개발 및 빌드 방법|Plugin 디자인 가이드|Plugin에서 제공할 기능 설계|사용자를 위한 사용가이드|
+|ABLESTACK Cockpit Plugin에 대한 소개|Plugin 개발 및 빌드 방법|Plugin 코딩 표준 및 디자인 표준 가이드|Plugin에서 제공할 기능 설계|사용자를 위한 사용가이드|

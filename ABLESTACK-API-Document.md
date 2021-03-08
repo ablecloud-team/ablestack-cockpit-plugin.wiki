@@ -1,2 +1,2 @@
 ## LIST
-* [sample document](sample-document)
+* [actionSample](sample-document)

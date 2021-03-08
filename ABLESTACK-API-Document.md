@@ -1,2 +1,2 @@
 ## LIST
-* createEx
+* sample document

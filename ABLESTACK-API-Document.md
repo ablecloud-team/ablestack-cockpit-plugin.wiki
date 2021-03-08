@@ -1,2 +1,2 @@
 ## LIST
-* sample document(sample-document)
+* [sample document](sample-document)

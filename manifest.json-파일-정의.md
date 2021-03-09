@@ -1,4 +1,4 @@
-## manifest.json
+## manifest.json 파일 정의
 
 Cockpit Plugin의 기본정보, 즉 플러그인의 이름과 버전, 그리고 필요한 Cockpit 버전, 기능의 이름과 경로 등을 정의하는 파일로, 해당 플러그인이 어떤 도구를 제공하는지의 자원 정보를 표시하는 파일이다. 
 

@@ -37,10 +37,18 @@ PluginRoot(ablestack)/tools/AblestackCommon/Ablestack/Common/AbleLogger.py
 ├── dist
 │   └── ablestack_common-0.1.post20210308.dev16-py3-none-any.whl
 ├── setup.cfg
+├── LICENSE
 └── setup.py
 ~~~
 
-#### setup.py
+#### setup.py, MANIFEST.in
+공통 라이브러리의 기본정보, 즉 라이브러리의 이름, 버전, 작성자, 의존성, python 버전등을 정의하는 파일이다.
+
+#### [[README.md|python 공통라이브러리 README]]
+공통 라이브러리에 대한 설명이 들어있는 문서이다. 공통 라이브러리의 사용법은 위 링크를 참조한다.
+
+#### build, dist
+공통 라이브러리를 빌드하거나 패키징시 생성되는 디렉터리이다.
 
 #### Ablestack/Common
-실제 기능이 정의되는 디렉터리
+실제 기능을 구현한 파일을 포함하는 디렉터리이다. 이 디렉터리 내부의 파일은 Ablestack.Common 패키지의 일부로 포함되게 된다.

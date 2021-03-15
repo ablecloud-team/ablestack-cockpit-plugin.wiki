@@ -1,2 +1,2 @@
-## [LIST](ABLESTACK-API-Document)
+## LIST
 * [actionSample](sample-document)

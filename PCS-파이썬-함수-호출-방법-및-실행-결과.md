@@ -6,8 +6,8 @@
 ### Request Parameters
 |[Request Parameters]|[Description]|[Required]|
 |:---:|:---:|:---:|
-|  cluster name         |    생성할 클러스터의 이름    |  Ture     |
-|  host names         |    클러스터를 구성할 호스트 목록      |  Ture     |
+|  cluster name         |    생성할 클러스터의 이름    |  True     |
+|  host names         |    클러스터를 구성할 호스트 목록      |  True     |
 ### Response Tags
 |[Response Name]|[Description]|
 |:---:|:---:|
@@ -24,8 +24,8 @@ python3 main.py config --cluster cloudcenter_cluster --hosts able1 able2 able3
 ### Request Parameters
 |[Request Parameters]|[Description]|[Required]|
 |:---:|:---:|:---:|
-|  resource name         |    생성할 리소스의 이름    |  Ture     |
-|  xml_path         |    virtual domain(cloudcenter vm) xml 파일의 절대 경로      |  Ture     |
+|  resource name         |    생성할 리소스의 이름    |  True     |
+|  xml_path         |    virtual domain(cloudcenter vm) xml 파일의 절대 경로      |  True     |
 ### Response Tags
 |[Response Name]|[Description]|
 |:---:|:---:|
@@ -45,7 +45,7 @@ python3 main.py create --resource cloudcenter_res --xml /opt/cloudcenter.xml
 ### Request Parameters
 |[Request Parameters]|[Description]|[Required]|
 |:---:|:---:|:---:|
-|  resource name         |    리소스의 이름    |  Ture     |
+|  resource name         |    리소스의 이름    |  True     |
 ### Response Tags
 |[Response Name]|[Description]|
 |:---:|:---:|
@@ -62,7 +62,7 @@ python3 main.py enable --resource cloudcenter_res
 ### Request Parameters
 |[Request Parameters]|[Description]|[Required]|
 |:---:|:---:|:---:|
-|  resource name         |    리소스의 이름    |  Ture     |
+|  resource name         |    리소스의 이름    |  True     |
 ### Response Tags
 |[Response Name]|[Description]|
 |:---:|:---:|
@@ -79,8 +79,8 @@ python3 main.py disable --resource cloudcenter_res
 ### Request Parameters
 |[Request Parameters]|[Description]|[Required]|
 |:---:|:---:|:---:|
-|  resource name         |    리소스의 이름    |  Ture     |
-|  target host         |    이동할 대상 호스트 이름    |  Ture     |
+|  resource name         |    리소스의 이름    |  True     |
+|  target host         |    이동할 대상 호스트 이름    |  True     |
 ### Response Tags
 |[Response Name]|[Description]|
 |:---:|:---:|
@@ -108,7 +108,7 @@ python3 main.py move --resource cloudcenter_res --target able3
 ### Request Parameters
 |[Request Parameters]|[Description]|[Required]|
 |:---:|:---:|:---:|
-|  resource name         |    리소스의 이름    |  Ture     |
+|  resource name         |    리소스의 이름    |  True     |
 ### Response Tags
 |[Response Name]|[Description]|
 |:---:|:---:|
@@ -125,7 +125,7 @@ python3 main.py cleanup --resource cloudcenter_res
 ### Request Parameters
 |[Request Parameters]|[Description]|[Required]|
 |:---:|:---:|:---:|
-|  resource name         |    리소스의 이름    |  Ture     |
+|  resource name         |    리소스의 이름    |  True     |
 ### Response Tags
 |[Response Name]|[Description]|
 |:---:|:---:|
@@ -142,7 +142,7 @@ python3 main.py remove --resource cloudcenter_res
 ### Request Parameters
 |[Request Parameters]|[Description]|[Required]|
 |:---:|:---:|:---:|
-|  resource name         |    리소스의 이름    |  Ture     |
+|  resource name         |    리소스의 이름    |  True     |
 ### Response Tags
 |[Response Name]|[Description]|
 |:---:|:---:|

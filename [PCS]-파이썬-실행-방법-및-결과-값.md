@@ -1,6 +1,6 @@
 # [ABLESTACK API Document](ABLESTACK-API-Document)
 ###### _ABLECLOUD ABLESTACK Allo v0.1 API Reference_
-## actionSample
+
 클러스터 구성
 
 ### Request Parameters
